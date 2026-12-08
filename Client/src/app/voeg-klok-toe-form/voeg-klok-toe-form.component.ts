@@ -1,4 +1,4 @@
-import { Component, EventEmitter, Output } from '@angular/core';
+import { Component, EventEmitter, Output, ChangeDetectionStrategy } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { Klok } from '../klok';
 
@@ -6,6 +6,7 @@ import { Klok } from '../klok';
     selector: 'app-voeg-klok-toe-form',
     imports: [FormsModule],
     templateUrl: './voeg-klok-toe-form.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './voeg-klok-toe-form.component.css'
 })
 export class VoegKlokToeFormComponent {

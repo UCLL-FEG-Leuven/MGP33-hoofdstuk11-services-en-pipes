@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { ThemeManager } from '../theme-manager';
 import { FormsModule } from '@angular/forms';
 
@@ -6,6 +6,7 @@ import { FormsModule } from '@angular/forms';
     selector: 'app-theme-selector',
     imports: [FormsModule],
     templateUrl: './theme-selector.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './theme-selector.css'
 })
 export class ThemeSelector implements OnInit {

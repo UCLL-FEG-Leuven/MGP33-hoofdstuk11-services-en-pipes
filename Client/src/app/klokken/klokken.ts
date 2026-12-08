@@ -1,4 +1,4 @@
-import { Component, ElementRef, OnInit, ViewChild, signal } from '@angular/core';
+import { Component, ElementRef, OnInit, ViewChild, signal, ChangeDetectionStrategy } from '@angular/core';
 
 import { Klok } from '../klok/klok';
 import { VoegKlokToeFormComponent } from '../voeg-klok-toe-form/voeg-klok-toe-form.component';
@@ -9,6 +9,7 @@ import { KlokApi } from '../klok-api';
     selector: 'app-klokken',
     imports: [Klok, VoegKlokToeFormComponent],
     templateUrl: './klokken.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './klokken.css'
 })
 export class Klokken implements OnInit {

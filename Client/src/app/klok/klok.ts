@@ -1,6 +1,9 @@
-import { Component, EventEmitter, Input, OnDestroy, OnInit, Output, 
-  Signal, WritableSignal, 
-  computed, signal } from '@angular/core';
+import {
+  Component, EventEmitter, Input, OnDestroy, OnInit, Output,
+  Signal, WritableSignal,
+  computed, signal,
+  ChangeDetectionStrategy
+} from '@angular/core';
 import { DatePipe } from '@angular/common';
 
 import { Klok as KlokModel } from '../klok';
@@ -10,6 +13,7 @@ import { ThemeManager } from '../theme-manager';
     selector: 'app-klok',
     imports: [DatePipe],
     templateUrl: './klok.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './klok.css'
 })
 export class Klok implements OnInit, OnDestroy {
